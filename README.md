@@ -13,14 +13,14 @@
 
 ---
 
-## 🎓 Education
+##  Education
 
-🏫 **Gachon University**
+🎓 **Gachon University**
 
 - B.S. in **Big Data Business** (School of Finance & Big Data)
 - Double Major in **Economics**
 
-## 📂 Projects
+##  Projects
 
 - **기업가치평가 기반 한국 상장기업 주가 예측** (비공개 진행 중)
   - 코스피·코스닥 기업의 재무·시장 데이터로 피어 비교 기준을 만들고 주가와 수익률 예측을 연구
@@ -41,7 +41,7 @@
   - 환경·인프라 지표로 홍수 확률을 예측하고, 위험 탐지 관점의 분류 모델과 비교
   - `Ridge` `LightGBM` `XGBoost` `Voting Ensemble`
 
-## 🌱 Activities & Community
+##  Activities & Community
 
 | 구분 | 활동명 | 기간 |
 | :---: | --- | :---: |
@@ -52,13 +52,13 @@
 | **리더십** | **가천대학교 빅데이터경영학과 학생회 'Way'** 기획팀장 | '25.03 ~ '25.12 |
 | **리더십** | **가천대학교 빅데이터경영학과 학생회 'All'** 기획팀원 | '24.03 ~ '24.12 |
 
-## 🏆 Awards & Certifications
+##  Awards & Certifications
 
 - **장려상** — 2026 한국경영과학회 추계학술대회 (경쟁 부문) | 2026<br>「시장수익률을 통제한 산업별 금리노출의 이질성에 관한 연구」
 - **SQLD** (SQL 개발자) — 한국데이터산업진흥원
 - **ADsP** (데이터분석 준전문가) — 한국데이터산업진흥원
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 #### Languages
 
