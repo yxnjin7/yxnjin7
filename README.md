@@ -7,34 +7,34 @@
 <a href="mailto:yxnjin200404@gmail.com"><img src="https://img.shields.io/badge/Email-yxnjin200404@gmail.com-C0613C?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/yxnjin7"><img src="https://img.shields.io/badge/GitHub-yxnjin7-4C9A6A?style=flat-square&logo=github&logoColor=white"/></a>
 
-> **"숫자 뒤의 이야기를, 그 이야기 뒤의 경제를 읽습니다."**
+**"숫자 뒤의 이야기를, 그 이야기 뒤의 경제를 읽습니다."**
 
 </div>
 
 ---
 
-## Education
+## 🎓 Education
 
 **Gachon University**
 
 - B.S. in **Big Data Business** (School of Finance & Big Data)
 - Double Major in **Economics**
 
-## Activities
+## 🌱 Activities & Community
 
-| 기관 | 역할 | 기간 |
-| --- | --- | --- |
-| **FINDS LAB** | 학부연구생 | |
-| 빅데이터경영학과 학생회 **'Way'** | 기획팀장 | 2025.03 – 2025.12 |
-| 빅데이터경영학과 학생회 **'All'** | 기획팀원 | 2024.03 – 2024.12 |
+| 구분 | 활동명 | 기간 |
+| :---: | --- | :---: |
+| **연구** | **FINDS LAB** 학부연구생 | |
+| **리더십** | **가천대학교 빅데이터경영학과 학생회 'Way'** 기획팀장 | '25.03 ~ '25.12 |
+| **리더십** | **가천대학교 빅데이터경영학과 학생회 'All'** 기획팀원 | '24.03 ~ '24.12 |
 
-## Awards & Certifications
+## 🏆 Awards & Certifications
 
 - **장려상** — 2026 한국경영과학회 추계학술대회 (경쟁 부문) | 2026
 - **SQLD** (SQL 개발자) — 한국데이터산업진흥원
 - **ADsP** (데이터분석 준전문가) — 한국데이터산업진흥원
 
-## Technical Skills
+## 🛠 Technical Skills
 
 #### Languages
 
