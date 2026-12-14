@@ -7,7 +7,7 @@
 <a href="mailto:yxnjin200404@gmail.com"><img src="https://img.shields.io/badge/Email-yxnjin200404@gmail.com-C0613C?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/yxnjin7"><img src="https://img.shields.io/badge/GitHub-yxnjin7-4C9A6A?style=flat-square&logo=github&logoColor=white"/></a>
 
-**"숫자 뒤의 이야기를, 그 이야기 뒤의 경제를 읽습니다."**
+**"데이터로 묻고, 데이터로 답하며, 더 나은 의사결정을 만듭니다."**
 
 </div>
 
