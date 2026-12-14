@@ -1,35 +1,32 @@
 <div align="center">
 
-# 👋 Hello, I'm Jung Yeonjin 
+# 👋 Hello, I'm Jung Yeonjin (정연진)
 
 **Data Analyst · Big Data Business × Economics · Python**
 
 <a href="mailto:yxnjin200404@gmail.com"><img src="https://img.shields.io/badge/Email-yxnjin200404@gmail.com-C0613C?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/yxnjin7"><img src="https://img.shields.io/badge/GitHub-yxnjin7-4C9A6A?style=flat-square&logo=github&logoColor=white"/></a>
 
-> **"Turning data into decisions — from economics to machine learning."**
+> **"Finding the story behind the numbers, and the economics behind the story."**
 
 </div>
 
 ---
-
-## About Me
-
-- 🔍 **Interests** — Data Analysis & Visualization · Machine Learning · Business Analytics · Financial Data · Sports Industry Analytics · Text Mining / NLP
 
 ## Education
 
 **Gachon University**
 
 - B.S. in **Big Data Business** (School of Finance & Big Data)
-- Double Major in **Economics** | (Mar 2024 – Present)
+- Double Major in **Economics**
 
 ## Activities
 
-- **FINDS LAB** — Undergraduate Researcher
-- **Bdai** — 13th Cohort, Project Class
-- **Student Council "Way", Dept. of Big Data Business** — Head of Planning Team | (Mar 2025 – Dec 2025)
-- **Student Council "All", Dept. of Big Data Business** — Planning Team Member | (Mar 2024 – Dec 2024)
+| Organization | Role | Period |
+| --- | --- | --- |
+| **FINDS LAB** | Undergraduate Researcher | |
+| **Student Council "Way"**, Dept. of Big Data Business | Head of Planning Team | Mar 2025 – Dec 2025 |
+| **Student Council "All"**, Dept. of Big Data Business | Planning Team Member | Mar 2024 – Dec 2024 |
 
 ## Awards & Certifications
 
