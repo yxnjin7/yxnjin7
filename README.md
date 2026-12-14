@@ -28,6 +28,9 @@
 - **[Heatwave Shock & Fresh Vegetable Prices](https://github.com/yxnjin7/heatwave-vegetable-prices)** 
   - 주산지 고온도일(HDD)이 잎채소 도매가격을 몇 주 뒤, 얼마나 끌어올리는지 분포시차 고정효과 모형으로 추정
   - `OpenAPI` `pandas` `statsmodels` `분포시차 모형` `고정효과` `HAC`
+- **[Unmanned Stores & Theft Rates](https://github.com/yxnjin7/unmanned-store-theft-analysis)** (팀 프로젝트)
+  - 무인점포 밀도와 절도율의 관계를 서울 25개 구·전국 222개 시군구에서 검증하고, 판매형/서비스형 비교로 지역 특성의 대리변수임을 확인
+  - `pandas` `statsmodels` `OLS (HC3)` `단계적 회귀` `VIF`
 - **[ESG-DART: 사업보고서의 ESG 언어는 무엇을 측정하는가](https://github.com/yxnjin7/esg-dart-project)** 
   - DART 사업보고서 127사 × 3년의 ESG 서술을 3가지 방식으로 점수화하고, 그 점수가 실제 ESG 등급을 재는지 기업 규모·공시 역량을 재는지 검증
   - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `KURE-v1` `Ordered Logit`
