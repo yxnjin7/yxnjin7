@@ -22,9 +22,9 @@
 
 ## 📂 Projects
 
-- **[DART 사업보고서 기반 ESG 공시 텍스트 분석](https://github.com/yxnjin7/esg-dart-text-analysis)**
-  - 127개 기업 사업보고서의 ESG 서술이 실제 ESG 등급을 반영하는지, 기업 규모·공시 분량의 영향인지 검증
-  - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `회귀분석`
+- **[사업보고서의 ESG 언어는 무엇을 측정하는가](https://github.com/yxnjin7/esg-dart-project)** (팀 프로젝트)
+  - DART 사업보고서 127사 × 3년의 ESG 서술을 3가지 방식으로 점수화하고, 그 점수가 실제 ESG 등급을 재는지 기업 규모·공시 역량을 재는지 검증
+  - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `KURE-v1` `Ordered Logit`
 - **[수질 데이터 기반 음용수 판별 모델](https://github.com/yxnjin7/water-potability-classification)**
   - 수질 지표로 음용 가능 여부를 분류하고, 오분류 위험까지 고려해 임계값을 조정
   - `RandomForest` `Threshold Tuning` `K-Means`
