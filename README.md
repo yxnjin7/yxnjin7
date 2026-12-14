@@ -22,6 +22,9 @@
 
 ## 📂 Projects
 
+- **기업가치평가 기반 한국 상장기업 주가 예측** (팀 프로젝트 · 비공개 진행 중)
+  - 코스피·코스닥 기업의 재무·시장 데이터로 피어 비교 기준을 만들고 주가와 수익률 예측을 연구
+  - `Python` `FnGuide` `OpenDART`
 - **[ESG-DART: 사업보고서의 ESG 언어는 무엇을 측정하는가](https://github.com/yxnjin7/esg-dart-project)** (팀 프로젝트)
   - DART 사업보고서 127사 × 3년의 ESG 서술을 3가지 방식으로 점수화하고, 그 점수가 실제 ESG 등급을 재는지 기업 규모·공시 역량을 재는지 검증
   - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `KURE-v1` `Ordered Logit`
