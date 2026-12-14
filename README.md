@@ -7,7 +7,7 @@
 <a href="mailto:yxnjin200404@gmail.com"><img src="https://img.shields.io/badge/Email-yxnjin200404@gmail.com-C0613C?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/yxnjin7"><img src="https://img.shields.io/badge/GitHub-yxnjin7-4C9A6A?style=flat-square&logo=github&logoColor=white"/></a>
 
-> **"Finding the story behind the numbers, and the economics behind the story."**
+> **"숫자 뒤의 이야기를, 그 이야기 뒤의 경제를 읽습니다."**
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Activities
 
-| Organization | Role | Period |
+| 기관 | 역할 | 기간 |
 | --- | --- | --- |
-| **FINDS LAB** | Undergraduate Researcher | |
-| **Student Council "Way"**, Dept. of Big Data Business | Head of Planning Team | Mar 2025 – Dec 2025 |
-| **Student Council "All"**, Dept. of Big Data Business | Planning Team Member | Mar 2024 – Dec 2024 |
+| **FINDS LAB** | 학부연구생 | |
+| 빅데이터경영학과 학생회 **'Way'** | 기획팀장 | 2025.03 – 2025.12 |
+| 빅데이터경영학과 학생회 **'All'** | 기획팀원 | 2024.03 – 2024.12 |
 
 ## Awards & Certifications
 
-- Encouragement Award — 2026 KORMS Fall Conference, Competition Track (2026)<br>Korean Operations Research and Management Science Society
-- SQLD (SQL Developer) — Korea Data Agency
-- ADsP (Advanced Data Analytics Semi-Professional) — Korea Data Agency
+- **장려상** — 2026 한국경영과학회 추계학술대회 (경쟁 부문) | 2026
+- **SQLD** (SQL 개발자) — 한국데이터산업진흥원
+- **ADsP** (데이터분석 준전문가) — 한국데이터산업진흥원
 
 ## Technical Skills
 
