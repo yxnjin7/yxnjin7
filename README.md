@@ -15,10 +15,18 @@
 
 ## 🎓 Education
 
-**Gachon University**
+🏫 **Gachon University**
 
 - B.S. in **Big Data Business** (School of Finance & Big Data)
 - Double Major in **Economics**
+
+## 📂 Projects
+
+| 프로젝트 | 설명 | 주요 기술 |
+| --- | --- | --- |
+| **[DART 사업보고서 기반 ESG 공시 텍스트 분석](https://github.com/yxnjin7/esg-dart-text-analysis)** | 127개 기업 사업보고서의 ESG 서술이 실제 ESG 등급을 반영하는지, 기업 규모·공시 분량의 영향인지 검증 | OpenDART API, Kiwi, TF-IDF, FastText, 회귀분석 |
+| **[수질 데이터 기반 음용수 판별 모델](https://github.com/yxnjin7/water-potability-classification)** | 수질 지표로 음용 가능 여부를 분류하고, 오분류 위험까지 고려해 임계값을 조정 | RandomForest, Threshold Tuning, K-Means |
+| **[홍수 확률 예측 모델](https://github.com/yxnjin7/flood-probability-prediction)** | 환경·인프라 지표로 홍수 확률을 예측하고, 위험 탐지 관점의 분류 모델과 비교 | Ridge, LightGBM, XGBoost, Voting Ensemble |
 
 ## 🌱 Activities & Community
 
@@ -34,7 +42,7 @@
 - **SQLD** (SQL 개발자) — 한국데이터산업진흥원
 - **ADsP** (데이터분석 준전문가) — 한국데이터산업진흥원
 
-## 🛠 Technical Skills
+## 🛠 Tech Stack
 
 #### Languages
 
@@ -42,7 +50,7 @@
 
 #### Data & ML
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/TF--IDF-5A6B7B?style=flat-square"/> <img src="https://img.shields.io/badge/FastText-3B5998?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/TF--IDF-5A6B7B?style=flat-square"/> <img src="https://img.shields.io/badge/FastText-3B5998?style=flat-square"/> <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square"/> <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square"/>
 
 #### Visualization
 
