@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hello, I'm Jung Yeonjin (정연진)
+# 👋 Hello, I'm Jung Yeonjin 
 
 **Data Analyst · Big Data Business × Economics · Python**
 
