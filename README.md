@@ -22,7 +22,7 @@
 
 ## 📂 Projects
 
-- **[ESG-DART: What Does ESG Language in Business Reports Measure?](https://github.com/yxnjin7/esg-dart-project)** (Team Project)
+- **[ESG-DART: 사업보고서의 ESG 언어는 무엇을 측정하는가](https://github.com/yxnjin7/esg-dart-project)** (팀 프로젝트)
   - DART 사업보고서 127사 × 3년의 ESG 서술을 3가지 방식으로 점수화하고, 그 점수가 실제 ESG 등급을 재는지 기업 규모·공시 역량을 재는지 검증
   - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `KURE-v1` `Ordered Logit`
 - **[Water Potability Classification](https://github.com/yxnjin7/water-potability-classification)**
@@ -36,6 +36,7 @@
 
 | 구분 | 활동명 | 기간 |
 | :---: | --- | :---: |
+| **학회** | **Bdai 13기** 정규 학회원 | '26.09 ~ '27.01 |
 | **연구** | **FINDS LAB** 학부연구생 | '26.07 ~ '26.09 |
 | **교육** | **LG Aimers 9기** | '26.06 ~ '26.09 |
 | **리더십** | **가천대학교 빅데이터경영학과 비상대책위원회** 위원장 | '26.01 ~ '26.03 |
