@@ -22,7 +22,7 @@
 
 ##  Projects
 
-- **[기업가치평가 기반 한국 상장기업 주가 예측](https://github.com/yxnjin7/Valution-Based-Stock-Prediction)** (팀 프로젝트)
+- **[기업가치평가 기반 한국 상장기업 주가 예측](https://github.com/yxnjin7/Valution-Based-Stock-Prediction)**
   - 공시 가용일 기준(PIT) 월별 패널로 업종 대비 할인 기업을 선별하고, 기업의 질·시장 반응을 결합한 VQM 전략의 60거래일 수익률 순위 예측력과 1억 원 모의투자 성과를 검증
   - `Python` `FnGuide` `OpenDART` `Elastic Net` `LightGBM` `Streamlit`
 - **[Heatwave Shock & Fresh Vegetable Prices](https://github.com/yxnjin7/heatwave-vegetable-prices)** 
