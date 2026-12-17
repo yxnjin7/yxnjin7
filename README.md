@@ -25,6 +25,9 @@
 - **[기업가치평가 기반 한국 상장기업 주가 예측](https://github.com/yxnjin7/Valution-Based-Stock-Prediction)**
   - 공시 가용일 기준(PIT) 월별 패널로 업종 대비 할인 기업을 선별하고, 기업의 질·시장 반응을 결합한 VQM 전략의 60거래일 수익률 순위 예측력과 1억 원 모의투자 성과를 검증
   - `Python` `FnGuide` `OpenDART` `Elastic Net` `LightGBM` `Streamlit`
+- **산업별 금리노출의 이질성 연구** (FINDS LAB 학부연구생 · 2026 한국경영과학회 추계학술대회 장려상)
+  - 시장수익률을 통제한 상태에서 금리 변화에 대한 산업별 주가수익률의 민감도를 추정하고, 산업 간 금리노출의 차이를 분석
+  - `회귀분석` `금리 민감도` `산업 분석`
 - **[Heatwave Shock & Fresh Vegetable Prices](https://github.com/yxnjin7/heatwave-vegetable-prices)** 
   - 주산지 고온도일(HDD)이 잎채소 도매가격을 몇 주 뒤, 얼마나 끌어올리는지 분포시차 고정효과 모형으로 추정
   - `OpenAPI` `pandas` `statsmodels` `분포시차 모형` `고정효과` `HAC`
