@@ -37,12 +37,6 @@
 - **[ESG-DART: 사업보고서의 ESG 언어는 무엇을 측정하는가](https://github.com/yxnjin7/esg-dart-project)** 
   - DART 사업보고서 127사 × 3년의 ESG 서술을 3가지 방식으로 점수화하고, 그 점수가 실제 ESG 등급을 재는지 기업 규모·공시 역량을 재는지 검증
   - `OpenDART API` `Kiwi` `TF-IDF` `FastText` `KURE-v1` `Ordered Logit`
-- **[Water Potability Classification](https://github.com/yxnjin7/water-potability-classification)**
-  - 수질 지표로 음용 가능 여부를 분류하고, 오분류 위험까지 고려해 임계값을 조정
-  - `RandomForest` `Threshold Tuning` `K-Means`
-- **[Flood Probability Prediction](https://github.com/yxnjin7/flood-probability-prediction)**
-  - 환경·인프라 지표로 홍수 확률을 예측하고, 위험 탐지 관점의 분류 모델과 비교
-  - `Ridge` `LightGBM` `XGBoost` `Voting Ensemble`
 
 ##  Activities & Community
 
