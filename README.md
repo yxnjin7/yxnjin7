@@ -22,9 +22,9 @@
 
 ##  Projects
 
-- **기업가치평가 기반 한국 상장기업 주가 예측** (비공개 진행 중)
-  - 코스피·코스닥 기업의 재무·시장 데이터로 피어 비교 기준을 만들고 주가와 수익률 예측을 연구
-  - `Python` `FnGuide` `OpenDART`
+- **[기업가치평가 기반 한국 상장기업 주가 예측](https://github.com/yxnjin7/Valution-Based-Stock-Prediction)** (팀 프로젝트)
+  - 공시 가용일 기준(PIT) 월별 패널로 업종 대비 할인 기업을 선별하고, 기업의 질·시장 반응을 결합한 VQM 전략의 60거래일 수익률 순위 예측력과 1억 원 모의투자 성과를 검증
+  - `Python` `FnGuide` `OpenDART` `Elastic Net` `LightGBM` `Streamlit`
 - **[Heatwave Shock & Fresh Vegetable Prices](https://github.com/yxnjin7/heatwave-vegetable-prices)** 
   - 주산지 고온도일(HDD)이 잎채소 도매가격을 몇 주 뒤, 얼마나 끌어올리는지 분포시차 고정효과 모형으로 추정
   - `OpenAPI` `pandas` `statsmodels` `분포시차 모형` `고정효과` `HAC`
